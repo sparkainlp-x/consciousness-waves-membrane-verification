@@ -1,0 +1,29 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>A soap bubble with a smart door: good help in, stranger out. Independent falsification suite for the Consciousness Waves Membrane toy: opposing-frame, self-template, Kuramoto calibration, hysteresis, geometry-vs-degree, awareness validation, erasure, and negative-kappa tests. Classical toy. Zero external replication so far. FAILs and negative results are kept in the repository.</p>",
+  "keywords": [
+    "synthetic",
+    "classical toy",
+    "negative results",
+    "reproducible",
+    "zero external replication"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/consciousness-waves-membrane-verification",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Consciousness waves membrane verification (classical toy, synthetic)",
+  "upload_type": "software",
+  "version": "0.1.0"
+}
